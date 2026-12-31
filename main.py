@@ -1,0 +1,1 @@
+print("I saw you waving, honest, but my mirror was fogged, the passenger in seat 4 was ringing the bell like it owed her money, and dispatch was already threatening to put me on the 5am airport run if I fell another minute behind.")
